@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Website1</title>
+  
+  <link href="css/bootstrap.css" rel="stylesheet">
+  <link rel="stylesheet" href="finalproject.css " />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <div class="logo-placeholder">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+            <path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          ويب بورتفوليو
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#about">about me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#html-css">HTML / CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#javascript">JavaScript</a></li>
+          <li class="nav-item"><a class="nav-link" href="#bootstrap">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact With me</a></li>
+          <li class="nav-item ms-3">
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" id="darkModeSwitch">
+              <label class="form-check-label" for="darkModeSwitch"> Dark Mode</label>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+<script></script>
+  <!-- Hero Section -->
+  <section class="container my-5">
+    <div class="hero text-center">
+      <h1 class="display-5">Welcome To My Website</h1>
+      <p class="lead mb-4">هنا هتلاقي شغلي في HTML، CSS، JavaScript، و Bootstrap...</p>
+      <a href="#html-css" class="btn btn-primary btn-lg me-2">شغل HTML/CSS</a>
+      <a href="#javascript" class="btn btn-outline-primary btn-lg">شغل JavaScript</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="container my-5">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <h2>about me</h2>
+        <p>I'm Abdo, a Front-End Developer passionate about building responsive and interactive websites. I learned HTML, CSS, JavaScript, and Bootstrap through ITI</p>
+        <p>I'm always looking for practical projects to improve my skills and build a strong portfolio. You can check out my work on GitHub or download my resume below.</p>
+        <a href="myportfolio.pdf" target="_blank" class="btn btn-secondary">تحميل السيرة</a>
+      </div>
+      <div class="col-lg-6 text-center">
+        <div class="p-4 rounded">
+          <img src="WhatsApp Image 2025-08-04 at 18.08.33_db643d25.jpg" alt="Personal Photo" class="img-fluid rounded-circle" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HTML/CSS Projects -->
+  <section id="html-css" class="container my-5">
+    <h2 class="mb-4">مشاريع HTML / CSS</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card project-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Personal Portfolio Website</h5>
+            <p class="card-text">A responsive personal site built with HTML and CSS. Includes sections for bio, projects, and contact info.</p>
+            <span class="badge badge-tech mb-2">HTML & CSS</span><br/>
+            <a href="myportfolio.pdf" class="stretched-link" target="_blank">View Project</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JavaScript Projects -->
+  <section id="javascript" class="container my-5">
+    <h2 class="mb-4">مشاريع JavaScript</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="card project-card h-100">
+          <div class="card-body">
+            <h5 class="card-title">Interactive Counter</h5>
+            <p class="card-text">A simple counter that increases or decreases using buttons. Demonstrates DOM manipulation and events in JavaScript.</p>
+            <span class="badge badge-tech mb-2">JavaScript</span><br/>
+            <button id="increment" class="btn btn-sm btn-primary mt-2">زيادة</button>
+            <button id="decrement" class="btn btn-sm btn-outline-primary mt-2">نقصان</button>
+            <p class="mt-2">العدد: <span id="counter">0</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap Projects -->
+  <section id="bootstrap" class="container my-5">
+    <h2 class="mb-4">مشاريع Bootstrap</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card project-card">
+          <div class="card-body">
+            <h5 class="card-title">Registration Form with Bootstrap</h5>
+            <p class="card-text">A fully responsive form using Bootstrap 5. Includes name, email, password fields, and basic validation.</p>
+            <span class="badge badge-tech mb-2">Bootstrap 5</span><br/>
+            <form>
+              <div class="mb-3">
+                <label class="form-label">الاسم</label>
+                <input type="text" class="form-control" placeholder="اكتب اسمك">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">البريد الإلكتروني</label>
+                <input type="email" class="form-control" placeholder="email@example.com">
+              </div>
+              <div class="mb-3">
+                <label class="form-label">كلمة المرور</label>
+                <input type="password" class="form-control" placeholder="كلمة مرور">
+              </div>
+              <button type="submit" class="btn btn-primary">سجل</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container my-5">
+    <div class="row">
+      <div class="col-md-6">
+        <h2>Contact</h2>
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" placeholder="Enter Your Name">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="email@example.com">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Massege</label>
+            <textarea class="form-control" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">send</button>
+        </form>
+      </div>
+      <div class="col-md-6">
+        <p>البريد: <a href="mailto:abdelrahmanelatar981@gmail.com">abdelrahmanelatar981@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 mt-5">
+    <div class="container text-center">
+      <p class="mb-1">&copy; <span id="year"></span> جميع الحقوق محفوظة.</p>
+      <small>Designed and developed by Abdo...</small>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.js"></script>
+  <script src="finalproject.js"></script>
+</body>
+</html>
